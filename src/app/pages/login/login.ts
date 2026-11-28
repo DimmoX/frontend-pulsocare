@@ -63,7 +63,7 @@ import { SCOPE_API } from '../../app.config';
           src="/img/monitor.png"
           alt=""
           aria-hidden="true"
-          class="absolute left-[28vw] top-[35vh] w-[31vw] h-auto opacity-90 drop-shadow-2xl pointer-events-none"
+          class="absolute left-[30vw] top-[39vh] w-[27vw] h-auto drop-shadow-2xl pointer-events-none"
         />
         <div class="absolute left-0 w-[56vw] bottom-[4vh] h-[10vh] opacity-90 pointer-events-none">
           <app-ecg-trace color="#7dd3fc" />
