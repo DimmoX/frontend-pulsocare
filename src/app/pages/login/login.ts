@@ -34,11 +34,11 @@ import { SCOPE_API } from '../../app.config';
   template: `
     <div
       class="relative min-h-dvh overflow-hidden bg-[var(--color-bg)] bg-cover bg-left-top"
-      style="background-image: url('/img/background.png')"
+      style="background-image: url('/img/background-login.png')"
     >
       <div class="relative min-h-dvh grid grid-cols-1 lg:grid-cols-[1.15fr_1fr]">
         <!-- PANEL IZQUIERDO: marca, beneficios y monitor -->
-        <section class="relative hidden lg:flex flex-col justify-start gap-8 pl-16 pr-8 pb-12 pt-[max(25vh,13.5vw)] text-white">
+        <section class="relative hidden lg:flex flex-col justify-start gap-10 pl-16 pr-8 pb-12 pt-[max(9vh,5.5vw)] text-white">
           <div class="flex flex-col gap-5 max-w-xl">
             <img src="/img/logo.png" alt="PulsoCare" class="w-72 h-auto -ml-6" />
             <p class="m-0 text-lg leading-relaxed text-white/90">
